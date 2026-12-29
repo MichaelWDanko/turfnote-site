@@ -1,20 +1,18 @@
 # TurfNote Site
 
-Static landing page and privacy policy for TurfNote.
+Static landing page and privacy policy for TurfNote on iOS, iPadOS, and macOS.
+The iPhone, iPad, and Mac apps share one [App Store listing](https://apps.apple.com/us/app/turfnote/id6787676253).
 
-The site is intended to be hosted with GitHub Pages at:
-
-```text
-turfnote.michaelwdanko.com
-```
+GitHub Pages hosts [the public site](https://turfnote.michaelwdanko.com/).
 
 ## Files
 
-- `index.html`: landing page
-- `privacy-policy.html`: App Store privacy policy page
-- `CNAME`: GitHub Pages custom domain
-- `assets/`: static brand assets
+- [Landing page](index.html)
+- [App Store privacy policy](privacy-policy.html)
+- [Shared styles](styles.css) and [navigation and animations](app.js)
+- [GitHub Pages custom domain](CNAME)
+- [Brand assets](assets/)
 
 ## Local Preview
 
-Open `index.html` in a browser.
+Open `index.html` in a browser and follow the Privacy link to check both pages.
