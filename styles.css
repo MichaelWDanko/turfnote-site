@@ -577,6 +577,11 @@ a {
   gap: 14px;
 }
 
+.footer-links a,
+.policy-card a {
+  overflow-wrap: anywhere;
+}
+
 .policy-main {
   padding: 54px 0 28px;
 }
